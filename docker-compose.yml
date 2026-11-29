@@ -1,7 +1,7 @@
 # Run a live-reloading local preview with:
 #   docker compose up
-# then open http://localhost:4000/ (bookshelf at /bookshelf/).
-# Edit any post, book, layout, or CSS file and the browser refreshes itself.
+# then open http://localhost:4000/.
+# Edit any post, layout, or CSS file and the browser refreshes itself.
 # Changes to _config.yml need a restart (docker compose restart).
 services:
   site:
